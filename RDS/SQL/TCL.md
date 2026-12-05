@@ -1,4 +1,4 @@
-prace s [[Transakce]]
+prace s [[zaloha/RDS/SQL/Transakce]]
 ###### Prikazy:
 - ###### COMMIT
 	- trasakce probene

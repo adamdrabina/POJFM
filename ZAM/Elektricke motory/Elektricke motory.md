@@ -1,5 +1,5 @@
 viz Teams
 
-[[vypocet otacek]]
+[[zaloha/ZAM/Elektricke motory/vypocet otacek]]
 
-[[skluz]]
+[[zaloha/ZAM/Elektricke motory/skluz]]

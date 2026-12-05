@@ -1,0 +1,8 @@
+- 128 bitu
+- Dual Stack
+- [[zaloha/SHW 1/Pojmy/Prefix vs Interface ID]]
+- ~~subnet mask~~
+- [[zaloha/SHW 1/Pojmy/IPv6 unicast]]
+- [[zaloha/SHW 1/Pojmy/Global unicast]]
+- [[zaloha/SHW 1/Pojmy/Link-local]]
+- [[zaloha/SHW 1/Pojmy/Unique local]]

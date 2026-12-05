@@ -1,0 +1,2 @@
+- vznikne tak, ze spojime dve oblasti => **oblast s vodivosti N + oblast s vodivostni P**
+- [[zaloha/ZAM 1/Polovodice/Hradlova vrstva]]

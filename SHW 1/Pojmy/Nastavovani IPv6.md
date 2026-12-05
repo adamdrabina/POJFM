@@ -1,0 +1,4 @@
+- staticky
+- DHCPv6
+- [[zaloha/SHW 1/Pojmy/SLAAC]]
+- Stateless DHCPv6

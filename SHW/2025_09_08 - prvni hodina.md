@@ -1,2 +1,2 @@
-[[Zakladni pojmy]]
-[[Router, Switch]]
+[[zaloha/SHW/Pojmy/Zakladni pojmy]]
+[[zaloha/SHW/Pojmy/Router, Switch]]

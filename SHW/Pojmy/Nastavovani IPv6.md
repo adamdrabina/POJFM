@@ -1,4 +1,4 @@
 - staticky
 - DHCPv6
-- [[SLAAC]]
+- [[zaloha/SHW/Pojmy/SLAAC]]
 - Stateless DHCPv6

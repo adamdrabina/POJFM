@@ -1,3 +1,3 @@
 - TCP
 - UDP
-- [[ICMP]]
+- [[zaloha/SHW/Pojmy/ICMP]]

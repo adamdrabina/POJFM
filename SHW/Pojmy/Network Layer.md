@@ -1,3 +1,3 @@
-- [[Packet]]
+- [[zaloha/SHW/Pojmy/Packet]]
 - posilani napric sitemi
-- na tomto layer se nachazi router -> [[Router]]
+- na tomto layer se nachazi router -> [[zaloha/SHW/Pojmy/Router]]

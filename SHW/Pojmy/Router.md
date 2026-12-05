@@ -5,4 +5,4 @@
 	- v 90% je switchem
 	- Access point
 	- bezdratovy
-- ma [[Route table]]
+- ma [[zaloha/SHW/Pojmy/Route table]]

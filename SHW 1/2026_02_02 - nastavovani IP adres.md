@@ -1,0 +1,2 @@
+- [[zaloha/SHW 1/Pojmy/Nastavovani IPv4]]
+- [[zaloha/SHW 1/Pojmy/Nastavovani IPv6]]

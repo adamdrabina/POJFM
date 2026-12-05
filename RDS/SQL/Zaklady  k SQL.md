@@ -1,4 +1,4 @@
-[[SQL]]
+[[zaloha/RDS/SQL]]
 ###### Integritni omezeni
 - entitni PK
 - domenove = datovy typ
@@ -30,7 +30,7 @@ vzdy si rict z obou stran
 spojitost s navrhovanim databazi
 staci dojit k 3NF (treti normalni formy)
 
-[[1. NF]]
+[[zaloha/RDS 1/1. NF]]
 	- splnuje tehdy, kdyz jsou vsechny atributy atomicke (kazdy atribut obsahuje jedinou hodnotu) napr jmeno a prijmeni, ulice a cislo popisne jsou rozdeleny
 	- rozdeluju SLOZENE atributy = jmeno a prijmeni, ulice a cislo popisne
 	- VICEHODNOTOVY atribut, napr kurzy word, excel, outlook

@@ -15,4 +15,4 @@
 		- ke strane N pripojime  **-**  zdroje
 		- kdyz otocime zdroj, elektrony cestuji z jedna strany na druho, a tak samo i diry
 		- timto se vrstva zuzi => **Propustny smer** (vznika proud)
-- pri pouziti dvou takovych prechodu (PNP nebo NPN) ziskama **[[Tranzistor]]**
+- pri pouziti dvou takovych prechodu (PNP nebo NPN) ziskama **[[zaloha/ZAM/Polovodice/Tranzistor]]**

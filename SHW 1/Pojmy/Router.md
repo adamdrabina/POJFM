@@ -1,0 +1,8 @@
+- smerovac
+- byva na konci kazde site
+- propojuje site
+- ###### WIFI router
+	- v 90% je switchem
+	- Access point
+	- bezdratovy
+- ma [[zaloha/SHW 1/Pojmy/Route table]]

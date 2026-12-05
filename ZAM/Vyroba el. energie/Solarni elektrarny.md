@@ -5,10 +5,10 @@ wattpeak =>spickovy vykon pri idealnich podminkach
 - spojeni clanku
 	- seriove - scita se U, I se nemeni
 	- paralelni - scita se I, U se nemeni
-	- ![[Pasted image 20250303091038.png]]
+	- ![[zaloha/IMG 1/Pasted image 20250303091038.png]]
 
 ###### Zapojeni
-![[Pasted image 20250303113634.png]]
+![[zaloha/IMG 1/Pasted image 20250303113634.png]]
 ###### Problemy:
 Skladovani
 nestabilnost

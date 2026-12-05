@@ -1,4 +1,4 @@
-zakladem je [[SQL]]
+zakladem je [[zaloha/RDS/SQL]]
 ##### Prihlasovaci udaje:
 username root
 password toor
@@ -9,17 +9,17 @@ port 3306
 - duraz na bezpecnost (sifrovani...)
 - funguje na strukture Client Server
 - umi vnorene dotazy
-- umi [[Pohled]]
-- umi [[Trigger]]
+- umi [[zaloha/RDS/SQL/Pohled]]
+- umi [[zaloha/RDS/SQL/Trigger]]
 - umi UNICODE
 - umi Full textove vyhledavani
-- podporuje [[Transakce]]
+- podporuje [[zaloha/RDS/SQL/Transakce]]
 - podporuje cizi klice (zalezi na enginu tabulky)
 - velmi rychly databazovy system
-- [[ODBC]]
+- [[zaloha/RDS/SQL/ODBC]]
 
 ##### Spusteni
 1) Pres vyhledavani
-![[Pasted image 20250324105543.png]]
+![[zaloha/IMG 1/Pasted image 20250324105543.png]]
 2) pres CMD
-![[Pasted image 20250324105848.png]]
+![[zaloha/IMG 1/Pasted image 20250324105848.png]]

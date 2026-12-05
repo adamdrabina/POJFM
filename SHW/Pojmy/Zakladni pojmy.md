@@ -7,4 +7,4 @@
 - ###### Peer to peer VS Client server
 	1. Client server - prima komunikace mezi clientem a serverem
 	2. Peer to peer - nelze poznat ktere zarizeni je server a client
-- ###### [[Network device]]
+- ###### [[zaloha/SHW/Pojmy/Network device]]

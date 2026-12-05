@@ -1,4 +1,4 @@
-- dnes casto nahrazeno [[Auto-MDIX]]
+- dnes casto nahrazeno [[zaloha/SHW/Pojmy/Auto-MDIX]]
 #### Straight-through
 - oba konce stejne zapojeni
 - PC <-> switch

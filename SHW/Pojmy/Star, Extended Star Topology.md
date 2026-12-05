@@ -1,4 +1,4 @@
-![[Pasted image 20251124105944.png]]
+![[zaloha/IMG 1/Pasted image 20251124105944.png]]
 ##### Star topology
 - mame v ucebne siti
 - vsechny zarizeni jsou zapojeny do jednoho switche

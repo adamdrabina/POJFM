@@ -1,33 +1,33 @@
 SŘBD
 ##### Odkazy:
-[[Modifikatory]]
-[[Syntaxe]]
-[[Pohled]]
-[[Transakce]]
-[[Trigger]]
-[[ODBC]]
-[[Prihlaseni pres CMD]]
-[[Zavorky]]
-[[Import]]
-[[Select]]
-[[Agregacni funkce]]
-[[Datovy typ]]
-[[Tvoreni tabulky]]
-[[Mazani tabulek]]
-[[Relacni algebra]]
+[[zaloha/RDS/SQL/Modifikatory]]
+[[zaloha/RDS/SQL/Syntaxe]]
+[[zaloha/RDS/SQL/Pohled]]
+[[zaloha/RDS/SQL/Transakce]]
+[[zaloha/RDS/SQL/Trigger]]
+[[zaloha/RDS/SQL/ODBC]]
+[[zaloha/RDS/SQL/Prihlaseni pres CMD]]
+[[zaloha/RDS/SQL/Zavorky]]
+[[zaloha/RDS/SQL/Import]]
+[[zaloha/RDS/SQL/Select]]
+[[zaloha/RDS/SQL/Agregacni funkce]]
+[[zaloha/RDS/SQL/Datovy typ]]
+[[zaloha/RDS/SQL/Tvoreni tabulky]]
+[[zaloha/RDS/SQL/Mazani tabulek]]
+[[zaloha/RDS/SQL/Relacni algebra]]
 ##### Struktura:
-- ###### [[DDL]]
+- ###### [[zaloha/RDS/SQL/DDL]]
 	- data definiton language
 	- hlavicka tabulky
 	- nazev, datovy typ, integritni omezeni
-- ###### [[DML]]
+- ###### [[zaloha/RDS/SQL/DML]]
 	- data manipulation language
 	- jednotlive zaznamy
 	- pridavat, mazat, ...
-- ###### [[DCL]]
+- ###### [[zaloha/RDS/SQL/DCL]]
 	- data control language
 	- pridelovani, odebirani prav uzivatelum
-- ###### [[TCL]]
+- ###### [[zaloha/RDS/SQL/TCL]]
 	- transaction control language
 - ###### (DQL)
 	- data query language

@@ -1,4 +1,4 @@
-#### [[UTP]]
+#### [[zaloha/SHW/Pojmy/UTP]]
 - Unshielded Twisted Pair
 - nebeznejsi
 - levny

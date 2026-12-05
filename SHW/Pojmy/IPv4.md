@@ -1,8 +1,8 @@
 - 192.168.20.5
 - celkem 32 bitu, 4 oktety
 - jeden oktet -> 8 bitu (1 bajt)
-- [[Nastavovani IPv4]]
-- [[Privatni vs Verejna]]
+- [[zaloha/SHW/Pojmy/Nastavovani IPv4]]
+- [[zaloha/SHW/Pojmy/Privatni vs Verejna]]
 - ##### maska site
 	- 255.255.224.0
 - ##### broadcast adress
@@ -17,5 +17,5 @@
 	- adresa routeru
 	- pocitac posila packet primo na router, kdyz neco posila do jine site, internetu
 
-![[Pasted image 20251006102041.png]]
-[[Procviceni]]
+![[zaloha/IMG 1/Pasted image 20251006102041.png]]
+[[zaloha/SHW/Pojmy/Procviceni]]

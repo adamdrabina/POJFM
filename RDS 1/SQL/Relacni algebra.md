@@ -1,0 +1,5 @@
+[[zaloha/RDS 1/SQL/Projekce]]
+[[zaloha/RDS 1/SQL/Selekce]]
+[[zaloha/RDS 1/SQL/Prunik]]
+[[zaloha/RDS 1/SQL/Sjednoceni]]
+[[zaloha/RDS 1/SQL/Diference]]
