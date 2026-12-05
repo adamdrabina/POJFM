@@ -1,2 +1,0 @@
-- ::1 => loopback, IP adresa meho zarizeni, pinguju sam sebe
-- [[zaloha/SHW 1/Pojmy/Global unicast]]

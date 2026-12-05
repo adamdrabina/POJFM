@@ -1,2 +1,0 @@
-- Neighbour discovery protocol
-- IPv6

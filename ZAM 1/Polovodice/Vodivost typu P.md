@@ -1,3 +1,0 @@
-- [[zaloha/ZAM 1/Polovodice/Kremik]] + prvnek pouze se tremi valencnimi elektrony (napr. Bor)
-- Kdyz se trojvazny prvek navaze na [[zaloha/ZAM 1/Polovodice/Kremik]] => chybejici elektron se bude jevit jako kladny naboj ([[zaloha/ZAM 1/Polovodice/Dira]])
-- Tato trojvazna primes = **Akceptor** 

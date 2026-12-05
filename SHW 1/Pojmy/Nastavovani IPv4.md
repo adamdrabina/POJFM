@@ -1,2 +1,0 @@
-- staticky
-- DHCP (server, client)

@@ -1,1 +1,0 @@
-![[zaloha/IMG 1/Pasted image 20250324105848.png]]

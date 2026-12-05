@@ -1,3 +1,0 @@
-- [[zaloha/SHW 1/Pojmy/Intermediary]]
-- [[zaloha/SHW 1/Pojmy/End device]]
-- [[zaloha/SHW 1/Pojmy/NIC]]
