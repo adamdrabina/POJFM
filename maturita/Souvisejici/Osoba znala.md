@@ -1,0 +1,3 @@
+- odborna kvalifikace
+- oborna praxe
+- zaskoleni a 

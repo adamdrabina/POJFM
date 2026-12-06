@@ -1,0 +1,7 @@
+- osoba je skolena o pravnich a ostatnich predpisech
+- skolena v oblasti moznych zdroju a pricin rizik
+- byly u ni tyto znalosti overeny
+- Cinnosti:
+	- prace podle pokynu na EZ mn a nn bez napeti
+	- prace s dohledem na EZ vn bez napeti
+	- prace pod dozorem osoby znale v blizkosti nekrytych zivych casti EZ vn pod napetim
