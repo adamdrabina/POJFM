@@ -11,3 +11,7 @@
 - **Kvalifikace:**
 	- ziskani kvalifikace lze ziskat ukonceni stredni skoly ze skupiny oboru 26 jako elektrotechnika
 	- ukonceni vysokoskolske vzdelani z oblasti Elektrotechnika
+- **Cinnosti**
+	- veskere prace na EZ
+	- do 1kV stridaveho napeti nebo 1,5kV stejnosmerneho napeti
+	- bez omezeni napeti
