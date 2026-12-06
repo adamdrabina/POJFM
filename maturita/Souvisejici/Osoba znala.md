@@ -1,3 +1,6 @@
 - odborna kvalifikace
 - oborna praxe
-- zaskoleni a 
+- zaskoleni a zkouska z odborne zpusobilosti
+- pokud skonci platnost prezkouseni, stane se z osoby znale [[Osoba poucena]]
+- Stupne:
+	- 
