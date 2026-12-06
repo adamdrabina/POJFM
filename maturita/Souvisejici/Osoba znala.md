@@ -2,9 +2,11 @@
 - oborna praxe
 - zaskoleni a zkouska z odborne zpusobilosti
 - pokud skonci platnost prezkouseni, stane se z osoby znale [[Osoba poucena]]
-- Stupne:
-	- Elektrotechnik - pro samostatnou cinnost
-	- Vedouci elektrotechnik - pro rizeni cinnosti
+- **Stupne:**
+	- **Elektrotechnik** - pro samostatnou cinnost
+	- **Vedouci elektrotechnik** - pro rizeni cinnosti
 		- lisi se rozsahem praxe...
-	- Revizni technik
-		- drzitel platneho osveceni k provadeni revizi na 
+	- **Revizni technik**
+		- drzitel platneho osveceni k provadeni revizi na EZ
+- Kvalifikace:
+	- ziskani kvalifikace lze ziskat ukonceni stredni skol
