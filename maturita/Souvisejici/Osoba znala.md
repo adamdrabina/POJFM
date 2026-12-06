@@ -8,5 +8,6 @@
 		- lisi se rozsahem praxe...
 	- **Revizni technik**
 		- drzitel platneho osveceni k provadeni revizi na EZ
-- Kvalifikace:
-	- ziskani kvalifikace lze ziskat ukonceni stredni skol
+- **Kvalifikace:**
+	- ziskani kvalifikace lze ziskat ukonceni stredni skoly ze skupiny oboru 26 jako elektrotechnika
+	- ukonceni vysokoskolske vzdelani z oblasti Elektrotechnika
